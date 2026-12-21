@@ -1,0 +1,21 @@
+{
+  "id": "shivang23f20002722/comment-category-prediction",
+  "id_no": 108677882,
+  "title": "Comment Category Prediction",
+  "code_file": "comment-category-prediction.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "comment-category-prediction-challenge"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:2565f241bd4ecac85a132676664dabd5e3e8b4567db1b936507a987b37095f59",
+  "machine_shape": "None"
+}
