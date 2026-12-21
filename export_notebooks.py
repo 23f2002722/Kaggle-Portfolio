@@ -50,10 +50,7 @@ for nb in all_notebooks:
     if not stub.exists():
         stub.write_text(
             f"# {nb.title}\n\n"
-            f"- **Kaggle:** https://www.kaggle.com/code/{nb.ref}\n"
-            f"- **Approach:** *(fill in)*\n"
-            f"- **Result:** *(fill in)*\n"
-            f"- **Limitation:** *(fill in)*\n"
+            f"- **Kaggle:** https://www.kaggle.com/code/{nb.ref}"
         )
 
 print(f"Done → {OUTPUT_DIR.resolve()}")
